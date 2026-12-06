@@ -1,0 +1,115 @@
+:root {
+  color-scheme: light;
+  font-family: var(--font-family-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --color-brand: #433477;
+  --color-brand-hover: #33295d;
+  --color-brand-leaf: #78a84a;
+  --color-brand-fresh: var(--color-brand-leaf);
+  --color-brand-pale: #eeeaf7;
+  --color-brand-line: rgb(67 52 119 / 25%);
+
+  --color-accent-amber: #f4a62a;
+  --color-accent-coral: #e85d75;
+  --color-coral-deep: #a12d45;
+  --color-accent-indigo: #433477;
+  --color-accent-teal: #168c86;
+  --color-accent-turmeric: #e8c94a;
+  --color-accent-terracotta: #e9783d;
+  --color-terracotta-deep: #a64620;
+  --color-teal-deep: #0e6462;
+  --color-saffron-soft: #fff0d6;
+  --color-coral-soft: #fbe3e7;
+  --color-indigo-soft: #eae6f5;
+  --color-teal-soft: #dcf1ee;
+  --color-turmeric-soft: #fff7c8;
+  --color-terracotta-soft: #fce6db;
+  --color-saffron-light: #ffe3a0;
+  --color-coral-light: #ff9eae;
+  --color-indigo-light: #c3b6f2;
+  --color-teal-light: #70d6ca;
+  --color-turmeric-light: #f8e77a;
+  --color-terracotta-light: #ffad83;
+
+  --color-mint: #dceae0;
+  --color-warm-ivory: #f8f2e8;
+  --color-warm-cream: var(--color-warm-ivory);
+  --color-neutral-paper: #f1eee8;
+  --color-neutral-cool: #e8eef1;
+  --color-neutral-deep: #eee9f0;
+
+  --color-process-saffron: var(--color-accent-amber);
+  --color-process-coral: var(--color-accent-coral);
+  --color-process-indigo: var(--color-accent-indigo);
+  --color-process-teal: var(--color-accent-teal);
+  --color-process-turmeric: var(--color-accent-turmeric);
+  --color-process-terracotta: var(--color-accent-terracotta);
+  --color-process-ivory: var(--color-warm-ivory);
+
+  --color-provider-zoho-red: #e42527;
+  --color-provider-zoho-amber: #f5a623;
+  --color-provider-zoho-blue: #009ade;
+
+  --color-ink: #20232c;
+  --color-muted: #585963;
+  --color-background: #ffffff;
+  --color-surface: #ffffff;
+  --color-border: #e2ded6;
+  --color-border-strong: #bdb7ad;
+  --color-white: #ffffff;
+  --color-error: #a52b24;
+  --color-success: #356b3d;
+  --color-info: #276a91;
+
+  --font-family-sans: "Aptos", "Segoe UI", "Noto Sans", Arial, sans-serif;
+  --font-family-display:
+    "Aptos Display", "Segoe UI Variable Display", "Segoe UI", "Noto Sans",
+    Arial, sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-display: clamp(3rem, 5.5vw, 5rem);
+  --font-weight-regular: 400;
+  --font-weight-medium: 550;
+  --font-weight-semibold: 650;
+  --font-weight-bold: 750;
+  --line-height-body: 1.6;
+  --line-height-heading: 1.12;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-14: 3.5rem;
+  --space-16: 4rem;
+  --space-18: 4.5rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-28: 7rem;
+  --space-32: 8rem;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-pill: 999px;
+
+  --content-width: 76rem;
+  --content-width-wide: 84rem;
+  --focus-ring: 0 0 0 3px rgb(67 52 119 / 28%);
+  --focus-ring-offset: 2px;
+  --shadow-resting: 0 2px 8px rgb(32 35 44 / 6%);
+  --shadow-raised: 0 8px 24px rgb(32 35 44 / 10%);
+  --transition-standard: 180ms ease;
+  --transition-emphasis: 280ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
